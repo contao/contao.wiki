@@ -1,1 +1,1 @@
-Welcome to the contao wiki!
+Welcome to the Contao wiki!
